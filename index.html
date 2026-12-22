@@ -3,174 +3,157 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Sai Challagundla teaches middle school robotics, researches educational technology, and writes a public diary.">
-<title>Sai Challagundla</title>
-<link rel="icon" href="data:,">
+<title>Sai Challagundla | Robotics teacher and ed tech researcher</title>
+<meta name="description" content="Sai Challagundla is a computer scientist and anthropologist who teaches middle school robotics and researches educational technology.">
+<link rel="canonical" href="https://s-chall.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Sai Challagundla">
+<meta property="og:title" content="Sai Challagundla">
+<meta property="og:description" content="Computer scientist and anthropologist. I teach middle school robotics and research educational technology.">
+<meta property="og:url" content="https://s-chall.github.io/">
+<meta property="og:image" content="https://s-chall.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sai Challagundla, computer scientist and anthropologist">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23973a97'/%3E%3Ctext x='16' y='24' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='23' fill='%23fff'%3ES%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://s-chall.github.io/",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Sai Challagundla",
+    "url": "https://s-chall.github.io/",
+    "description": "Computer scientist and anthropologist who teaches middle school robotics and researches educational technology.",
+    "knowsAbout": ["Educational technology", "Robotics education", "Computer science", "Anthropology"],
+    "sameAs": [
+      "https://scholar.google.com/citations?hl=en&user=YN-W_WAAAAAJ",
+      "https://github.com/s-chall"
+    ]
+  }
+}
+</script>
+<script>try { const t = localStorage.getItem('site-theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
 <style>
-:root { color-scheme: light; --background: #fff; --foreground: #262626; --muted: #737373; --accent: #973a97; --photo: #f5f5f5; }
-:root[data-theme="dark"] { color-scheme: dark; --background: #171717; --foreground: #e5e5e5; --muted: #a3a3a3; --accent: #d887d8; --photo: #262626; }
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#fff, #171717);
+  --ink: light-dark(#262626, #e5e5e5);
+  --muted: light-dark(#6b6b6b, #a3a3a3);
+  --accent: light-dark(#973a97, #d887d8);
+  --rule: light-dark(#e2e2e2, #363636);
+}
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
 * { box-sizing: border-box; }
-[hidden] { display: none !important; }
+html { scroll-padding-top: 24px; }
 body {
   margin: 0;
-  min-height: 100vh;
-  background: var(--background);
-  color: var(--foreground);
-  font: 400 clamp(1rem, .97rem + .2vw, 1.125rem)/1.6 "Iowan Old Style", Georgia, serif;
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 clamp(1.0625rem, 1rem + .25vw, 1.1875rem)/1.6 "Iowan Old Style", "Iowan Old Style BT", Georgia, serif;
+  -webkit-text-size-adjust: 100%;
+  overflow-x: clip;
 }
-.container {
-  width: min(100% - clamp(32px, 8vw, 96px), 40rem);
-  margin-inline: auto;
+.col { width: min(100% - 40px, 42rem); margin-inline: auto; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+button { font: inherit; color: var(--muted); background: none; border: 0; padding: 0; min-height: 44px; cursor: pointer; }
+button:hover { color: var(--accent); }
+
+nav { display: flex; justify-content: space-between; align-items: center; padding-block: 12px; }
+nav div { display: flex; flex-wrap: wrap; column-gap: clamp(14px, 4vw, 26px); }
+nav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--muted); font-size: 1rem; text-decoration: none; }
+nav a:hover { color: var(--accent); text-decoration: underline; }
+#theme { width: 44px; display: grid; place-items: center; margin-right: -12px; }
+#theme svg { width: 20px; }
+
+#about { padding-top: clamp(24px, 5vh, 52px); }
+h1 { font-size: clamp(2.25rem, 1.5rem + 3.6vw, 3.5rem); line-height: 1.05; letter-spacing: -.03em; margin: 0 0 10px; text-wrap: balance; }
+.tagline { font-size: 1.2em; line-height: 1.4; color: var(--muted); margin: 0 0 1.4em; }
+p { margin: 0 0 .9em; text-wrap: pretty; }
+
+section:not(#about) { margin-top: clamp(36px, 5vw, 52px); padding-top: clamp(20px, 3vw, 28px); border-top: 1px solid var(--rule); }
+h2 { font-size: 1.5rem; line-height: 1.2; letter-spacing: -.015em; margin: 0 0 18px; }
+h3 { font-size: 1.0625em; line-height: 1.35; margin: 0; }
+ul { list-style: none; margin: 0; padding: 0; }
+li + li { margin-top: 24px; }
+li { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 24px; align-items: baseline; }
+li p { grid-column: 1; margin: 3px 0 0; color: var(--muted); }
+li > span, time { color: var(--muted); font-size: .9375rem; white-space: nowrap; }
+.sample { color: var(--muted); font-size: .9375rem; font-style: italic; }
+
+footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; padding-block: 16px 28px; border-top: 1px solid var(--rule); color: var(--muted); font-size: .9375rem; }
+main { padding-bottom: clamp(40px, 6vw, 60px); }
+footer div { display: flex; flex-wrap: wrap; column-gap: 20px; }
+footer a, footer span { display: inline-flex; align-items: center; min-height: 44px; }
+
+@media (max-width: 480px) {
+  li { grid-template-columns: minmax(0, 1fr); }
+  li > span, li > time { grid-row: 1; }
 }
-nav { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-block: 10px; }
-.nav-links { display: flex; flex-wrap: wrap; gap: 0 clamp(10px, 3vw, 24px); }
-a { color: var(--accent); text-decoration: none; }
-a:hover { text-decoration: underline; text-underline-offset: 3px; }
-.nav-links a { display: inline-flex; align-items: center; min-height: 44px; color: var(--muted); font-size: .9375rem; }
-.nav-links a[aria-current] { color: var(--accent); }
-a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-.theme-toggle { flex: 0 0 44px; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; background: transparent; color: var(--muted); cursor: pointer; }
-.theme-toggle:hover { color: var(--accent); }
-.theme-toggle svg { width: 19px; height: 19px; }
-.page { padding-top: clamp(22px, 4vw, 40px); }
-h1 { font-size: clamp(1.875rem, 1.32rem + 2.8vw, 3rem); line-height: 1.08; letter-spacing: -.035em; margin: 0 0 8px; }
-h2 { font-size: clamp(1.25rem, 1.16rem + .45vw, 1.5rem); line-height: 1.25; margin: 0 0 10px; }
-p { margin: 0 0 .8em; }
-.intro-header { margin-bottom: clamp(16px, 3vw, 24px); }
-.tagline { color: var(--muted); margin: 0; }
-.bio p:last-child, .entry p, .diary-note { margin-bottom: 0; }
-.bio a { text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
-.content-section { margin-top: clamp(20px, 3vw, 28px); padding-top: clamp(14px, 2vw, 18px); border-top: 1px solid color-mix(in srgb, var(--muted) 32%, transparent); }
-.entry-list { list-style: none; padding: 0; margin: 0; }
-.entry {
-  --preview-width: clamp(5.5rem, 20vw, 8rem);
-  display: grid;
-  grid-template-columns: var(--preview-width) minmax(0, 1fr);
-  gap: clamp(12px, 3vw, 20px);
-  align-items: center;
-}
-.entry h3 { font-size: 1.0625rem; line-height: 1.3; margin: 0 0 4px; }
-.entry p { color: var(--muted); font-size: 1rem; line-height: 1.5; }
-footer { padding-block: 14px 22px; margin-top: 24px; color: var(--muted); font-size: .875rem; }
-footer p { margin: 0; }
-.preview { width: 100%; min-height: 62px; aspect-ratio: 8/5; display: flex; align-items: center; justify-content: center; background: var(--photo); color: var(--accent); padding: 8px; border: 0; border-radius: 4px; font: inherit; cursor: pointer; }
-.preview svg { display: block; width: 100%; height: 100%; }
-.preview .bar { transform-box: fill-box; transform-origin: bottom; }
-.animated-preview .bar { animation: bar-change 2.4s ease-in-out infinite alternate; }
-.animated-preview .bar:nth-child(2n) { animation-delay: -.8s; }
-.animated-preview .bar:nth-child(3n) { animation-delay: -1.6s; }
-@keyframes bar-change { from { transform: scaleY(.4); } to { transform: scaleY(1); } }
-.video-preview { color: var(--foreground); flex-direction: column; gap: 4px; font-size: .75rem; line-height: 1.25; }
-.video-preview svg { width: 20px; height: 20px; }
-.video-preview:hover { color: var(--accent); }
-.preview:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
-dialog { width: min(620px, calc(100% - 40px)); padding: 28px; background: var(--background); color: var(--foreground); border: 1px solid var(--muted); }
-dialog::backdrop { background: #0007; }
-dialog h2 { font-size: 24px; margin: 20px 0 16px; }
-.close-demo { font: inherit; min-height: 44px; padding: 0; color: var(--foreground); background: none; border: 0; text-decoration: underline; cursor: pointer; }
-.animated-preview { cursor: default; }
-.animated-preview .bar { animation-play-state: paused; }
-@media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .animated-preview:hover .bar { animation-play-state: running; }
-}
-@media (prefers-reduced-motion: reduce) { .animated-preview .bar { animation: none; } }
-.diary-entry { margin-top: 12px; }
-.diary-entry summary { width: fit-content; padding-block: 8px; color: var(--accent); cursor: pointer; }
-.diary-entry summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-.diary-entry time { margin-inline-start: 8px; color: var(--muted); font-size: .875rem; white-space: nowrap; }
-.diary-entry article { margin-top: 8px; }
-.diary-entry article p:last-child { margin-bottom: 0; }
 </style>
 </head>
 <body>
-<header class="container">
-<nav aria-label="Main navigation">
-<div class="nav-links"><a href="#about" aria-current="page">about</a><a href="#projects">projects</a><a href="#writing">writing</a><a href="#diary">diary</a></div>
-<button class="theme-toggle" type="button" aria-label="Switch to dark theme" hidden>
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20.5 13A8.5 8.5 0 0 1 11 3.5 8.5 8.5 0 1 0 20.5 13Z"/></svg>
-</button>
+<header class="col">
+<nav aria-label="Main">
+  <div><a href="#about">about</a><a href="#projects">projects</a><a href="#writing">writing</a><a href="#diary">diary</a></div>
+  <button id="theme" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 13A8.5 8.5 0 0 1 11 3.5 8.5 8.5 0 1 0 20.5 13Z"/></svg></button>
 </nav>
 </header>
-<main class="container">
-<section id="about" class="page" aria-labelledby="about-title">
-<header class="intro-header">
-  <h1 id="about-title">Sai Challagundla</h1>
-  <p class="tagline">Computer scientist and anthropologist</p>
-</header>
-<div class="bio">
-  <p>I teach robotics in Montgomery County middle schools and am preparing to share research on educational technology tools that could help my students. You can find my <a href="https://scholar.google.com/citations?hl=en&amp;user=YN-W_WAAAAAJ">previous research on Google Scholar</a>.</p>
-  <p>Feel free to snoop around. If anything catches your interest, I’d love to hear from you at <a href="mailto:sschallag@gmail.com">sschallag@gmail.com</a>.</p>
-</div>
+
+<main>
+<section id="about">
+  <div class="col">
+    <h1>Sai Challagundla</h1>
+    <p class="tagline">Computer scientist and anthropologist</p>
+    <p>I teach robotics in Montgomery County middle schools and research educational technology tools that could help my students. My <a href="https://scholar.google.com/citations?hl=en&amp;user=YN-W_WAAAAAJ">previous research is on Google Scholar</a>.</p>
+    <!-- Replace you@example.com with your address, here and in the footer -->
+    <p>Feel free to snoop around. If anything catches your interest, I’d love to hear from you at <a href="mailto:you@example.com">you@example.com</a>.</p>
+  </div>
 </section>
-<section id="projects" class="content-section" aria-labelledby="projects-title">
-  <h2 id="projects-title">Projects</h2>
-  <ul class="entry-list">
-    <li class="entry">
-      <button class="preview video-preview" id="open-demo" type="button" aria-label="Preview the educational technology research demo" aria-haspopup="dialog">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4L20 12L7 20Z"/></svg>
-        <span>Demo preview</span>
-      </button>
-      <div><h3>Educational technology research</h3><p>Research in progress on tools that could help middle school students learn.</p></div>
-    </li>
+
+<section id="projects" class="col">
+  <h2>Projects</h2>
+  <ul>
+    <li><h3>Educational technology research</h3><span>In progress</span><p>Looking at tools that could help middle school students learn.</p></li>
+    <li><h3><a href="https://scholar.google.com/citations?hl=en&amp;user=YN-W_WAAAAAJ">Previous research</a></h3><span>Google Scholar</span><p>My published work so far.</p></li>
   </ul>
 </section>
-<section id="writing" class="content-section" aria-labelledby="writing-title">
-  <h2 id="writing-title">Writing</h2>
-  <ul class="entry-list">
-    <li class="entry">
-      <div class="preview animated-preview" aria-hidden="true"><svg viewBox="0 0 125 65" aria-hidden="true"><g fill="currentColor" opacity=".7"><rect class="bar" x="8" y="35" width="16" height="25"/><rect class="bar" x="37" y="15" width="16" height="45"/><rect class="bar" x="66" y="25" width="16" height="35"/><rect class="bar" x="95" y="5" width="16" height="55"/></g></svg></div>
-      <div><h3>Writing preview</h3><p>An animated sample of how a data story could look.</p></div>
-    </li>
+
+<section id="writing" class="col">
+  <h2>Writing</h2>
+  <!-- SAMPLE ENTRIES: replace with real articles before publishing -->
+  <p class="sample">Sample entries, to show the layout.</p>
+  <ul>
+    <li><h3><a href="#writing">Teaching robotics in middle school</a></h3><time datetime="2027-01">Jan 2027</time><p>What a class looks like, from the first motor to the final project.</p></li>
+    <li><h3><a href="#writing">Choosing a classroom tool</a></h3><time datetime="2027-01">Jan 2027</time><p>The questions I ask before putting software in front of students.</p></li>
   </ul>
 </section>
-<section id="diary" class="content-section" aria-labelledby="diary-title">
-  <h2 id="diary-title">Diary</h2>
-  <p class="diary-note">I’m keeping a public diary to document this chapter of my life and learn from readers’ feedback.</p>
+
+<section id="diary" class="col">
+  <h2>Diary</h2>
+  <p>I’m keeping a public diary to document this chapter of my life and learn from readers’ feedback.</p>
 </section>
 </main>
-<footer class="container"><p>© 2026 Sai Challagundla</p></footer>
-<dialog id="demo-dialog" aria-labelledby="demo-title">
-  <button class="close-demo" type="button" autofocus>Close</button>
-  <h2 id="demo-title">Educational technology research</h2>
-  <p>A demo video hasn’t been added yet.</p>
-</dialog>
+
+<footer class="col">
+  <span>© 2026 Sai Challagundla</span>
+  <div><a href="mailto:you@example.com">Email</a><a href="https://scholar.google.com/citations?hl=en&amp;user=YN-W_WAAAAAJ" rel="me">Google Scholar</a><a href="https://github.com/s-chall" rel="me">GitHub</a></div>
+</footer>
+
 <script>
-(() => {
-  const links = [...document.querySelectorAll('.nav-links a')];
-  function updateNavigation() {
-    let current = location.hash.slice(1) || 'about';
-    if (current === 'blog') { location.replace('#writing'); return; }
-    const entry = document.getElementById(current);
-    if (entry?.matches('.diary-entry')) {
-      entry.open = true;
-      current = 'diary';
-    }
-    links.forEach(link => {
-      if (link.hash === '#' + current) link.setAttribute('aria-current', 'location');
-      else link.removeAttribute('aria-current');
-    });
-  }
-  updateNavigation();
-  addEventListener('hashchange', updateNavigation);
-  const dialog = document.querySelector('#demo-dialog');
-  document.querySelector('#open-demo').addEventListener('click', () => dialog.showModal());
-  dialog.querySelector('.close-demo').addEventListener('click', () => dialog.close());
-  const toggle = document.querySelector('.theme-toggle');
-  toggle.hidden = false;
-  function setTheme(theme) {
-    document.documentElement.dataset.theme = theme;
-    toggle.setAttribute('aria-label', 'Switch to ' + (theme === 'dark' ? 'light' : 'dark') + ' theme');
-    toggle.setAttribute('aria-pressed', String(theme === 'dark'));
-  }
-  let initial = 'light';
-  try { initial = localStorage.getItem('site-theme') === 'dark' ? 'dark' : 'light'; } catch {}
-  setTheme(initial);
-  toggle.addEventListener('click', () => {
-    const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-    setTheme(theme);
-    try { localStorage.setItem('site-theme', theme); } catch {}
-  });
-})();
+{
+  const $ = id => document.getElementById(id), root = document.documentElement;
+  $('theme').onclick = () => {
+    const now = root.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    root.dataset.theme = now === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('site-theme', root.dataset.theme); } catch {}
+  };
+}
 </script>
 </body>
 </html>
