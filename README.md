@@ -17,7 +17,7 @@ Visit http://localhost:8000.
 Edit `index.html` directly. No dependencies or build step are required.
 
 - Update the introduction, bio, and contact links in About.
-- Add writing and project entries in their respective sections. Link entries to finished pages or external resources when available. The unlinked files in `writing/` and `projects/` are starter pages.
+- Add project, writing and diary entries in their sections. Comments in the Writing and Diary sections hold a template to copy.
 - Navigation uses in-page anchors; old `#blog` links redirect to `#writing`.
 
 ## Hosting
