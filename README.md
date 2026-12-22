@@ -1,27 +1,42 @@
-# Personal website
+# sai-chall.com
 
-Sai Challagundla’s static personal website, with an introduction, writing, and projects on one responsive page. Includes light and dark themes.
+Personal website of Sai Challagundla. One static HTML page with no build step or dependencies.
 
 ## Preview
-
-Open `index.html` in a browser, or run:
 
 ```sh
 python3 -m http.server 8000
 ```
 
-Visit http://localhost:8000.
+Then open http://localhost:8000.
 
-## Add your content
+## Files
 
-Edit `index.html` directly. No dependencies or build step are required.
+- `index.html`: the whole site, styles included
+- `og.png`: image shown when the link is shared
+- `robots.txt`, `sitemap.xml`: for search engines. Add each new page to the sitemap.
 
-- Update the introduction, bio, and contact links in About.
-- Add project, writing and diary entries in their sections. Comments in the Writing and Diary sections hold a template to copy.
-- Navigation uses in-page anchors; old `#blog` links redirect to `#writing`.
+## Add an article
 
-## Hosting
+In the Writing section, replace the "No articles yet." line with:
 
-This repository is ready for static hosting. To use GitHub Pages, enable Pages for the `main` branch at the repository root in Settings → Pages. This step is separate from uploading the source.
+```html
+<ul>
+  <li><h3><a href="writing/article-name.html">Title</a></h3><time datetime="2027-01-15">Jan 2027</time><p>One sentence about it.</p></li>
+</ul>
+```
 
-Layout adapted from https://aandyw.github.io/. Personal content, projects, and posts are not copied from the reference.
+## Add a diary entry
+
+Put this under the Diary intro, newest first. Only the newest needs `open`.
+
+```html
+<details id="2027-01-15" open>
+  <summary><h3>Title</h3><time datetime="2027-01-15">Jan 15, 2027</time></summary>
+  <p>Text.</p>
+</details>
+```
+
+## Credit
+
+Original layout adapted from https://aandyw.github.io/.
